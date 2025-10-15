@@ -1,0 +1,7 @@
+filebeat.inputs:
+- type: log
+enabled: true
+paths:
+- /opt/jfrog/artifactory/var/log/*.log
+output.logstash:
+hosts: ["<ELK_Server_Private_IP>:5044"]
